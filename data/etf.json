@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-24T17:29:29.131350+00:00",
+  "last_updated_utc": "2026-12-25T17:26:22.670358+00:00",
   "nse_timestamp": "24-Dec-2026 16:00:00",
   "count": 370,
   "etfs": [
@@ -20,7 +20,7 @@
       "nearYearHigh": 60.8,
       "nearYearLow": -3.574311926605508,
       "perChange30d": -3.64,
-      "perChange365d": -30.1
+      "perChange365d": -32.59
     },
     {
       "symbol": "GOLDBEES",
@@ -39,7 +39,7 @@
       "nearYearHigh": 30.525178884838656,
       "nearYearLow": -3.0436523828594377,
       "perChange30d": -0.23,
-      "perChange365d": -9.1
+      "perChange365d": -9.19
     },
     {
       "symbol": "LIQUIDBEES",
@@ -77,7 +77,7 @@
       "nearYearHigh": 3.4215191143516566,
       "nearYearLow": -14.72387763210171,
       "perChange30d": -0.31,
-      "perChange365d": -2.42
+      "perChange365d": -2.36
     },
     {
       "symbol": "LIQUIDCASE",
@@ -92,11 +92,11 @@
       "tradedValue": 1799528514.6,
       "nav": 117.5831,
       "yearHigh": 118.11,
-      "yearLow": 111.95,
+      "yearLow": 111.98,
       "nearYearHigh": 0.3725340784014882,
-      "nearYearLow": -5.1094238499330045,
+      "nearYearLow": -5.081264511519912,
       "perChange30d": 0.51,
-      "perChange365d": 5.09
+      "perChange365d": 5.06
     },
     {
       "symbol": "LIQUID1",
@@ -115,7 +115,7 @@
       "nearYearHigh": 0.9373913043478237,
       "nearYearLow": -5.337031900138699,
       "perChange30d": 0.5,
-      "perChange365d": 5.14
+      "perChange365d": 5.11
     },
     {
       "symbol": "PVTBANIETF",
@@ -134,7 +134,7 @@
       "nearYearHigh": 5.329341317365263,
       "nearYearLow": -30.769230769230774,
       "perChange30d": 1.83,
-      "perChange365d": 10.38
+      "perChange365d": 10.5
     },
     {
       "symbol": "ITBEES",
@@ -153,7 +153,7 @@
       "nearYearHigh": 20.487915066636546,
       "nearYearLow": -23.292469352014017,
       "perChange30d": -0.93,
-      "perChange365d": -18.24
+      "perChange365d": -17.74
     },
     {
       "symbol": "TATSILV",
@@ -172,7 +172,7 @@
       "nearYearHigh": 58.91737891737891,
       "nearYearLow": -3.517587939698494,
       "perChange30d": -3.22,
-      "perChange365d": -29.69
+      "perChange365d": -32.17
     },
     {
       "symbol": "BANKBEES",
@@ -191,7 +191,7 @@
       "nearYearHigh": 3.6193544573185163,
       "nearYearLow": -26.390557773557106,
       "perChange30d": 0.34,
-      "perChange365d": 6.74
+      "perChange365d": 6.82
     },
     {
       "symbol": "LIQUIDADD",
@@ -206,11 +206,11 @@
       "tradedValue": 429932652.82,
       "nav": 1161.0965,
       "yearHigh": 1175.19,
-      "yearLow": 1105.7,
+      "yearLow": 1106.0,
       "nearYearHigh": 1.1368374475616816,
-      "nearYearLow": -5.076422175997095,
+      "nearYearLow": -5.047920433996377,
       "perChange30d": 0.5,
-      "perChange365d": 5.08
+      "perChange365d": 5.05
     },
     {
       "symbol": "CPSEETF",
@@ -229,7 +229,7 @@
       "nearYearHigh": 19.25,
       "nearYearLow": -7.538644470868019,
       "perChange30d": 0.48,
-      "perChange365d": -0.78
+      "perChange365d": -0.8
     },
     {
       "symbol": "SILVERIETF",
@@ -248,7 +248,7 @@
       "nearYearHigh": 60.637215528781795,
       "nearYearLow": -3.5279205689740296,
       "perChange30d": -3.47,
-      "perChange365d": -30.19
+      "perChange365d": -32.61
     },
     {
       "symbol": "LIQUIDBETF",
@@ -267,7 +267,7 @@
       "nearYearHigh": 2.207894736842112,
       "nearYearLow": -10.385765491019255,
       "perChange30d": 0.49,
-      "perChange365d": 4.98
+      "perChange365d": 4.95
     },
     {
       "symbol": "GOLDIETF",
@@ -286,7 +286,7 @@
       "nearYearHigh": 32.31645569620253,
       "nearYearLow": -3.6843125848361424,
       "perChange30d": 0.09,
-      "perChange365d": -8.93
+      "perChange365d": -8.99
     },
     {
       "symbol": "TATAGOLD",
@@ -301,11 +301,11 @@
       "tradedValue": 357661963.56,
       "nav": 12.0034,
       "yearHigh": 17.7,
-      "yearLow": 10.33,
+      "yearLow": 11.78,
       "nearYearHigh": 31.41242937853107,
-      "nearYearLow": -17.521781219748313,
+      "nearYearLow": -3.056027164685919,
       "perChange30d": 0.17,
-      "perChange365d": -8.87
+      "perChange365d": -8.93
     },
     {
       "symbol": "LIQUIDPLUS",
@@ -324,7 +324,7 @@
       "nearYearHigh": 0.6343826525179991,
       "nearYearLow": -5.717603081105589,
       "perChange30d": 0.51,
-      "perChange365d": 5.15
+      "perChange365d": 5.12
     },
     {
       "symbol": "GOLD1",
@@ -343,7 +343,7 @@
       "nearYearHigh": 34.22784810126582,
       "nearYearLow": -3.8265560995104386,
       "perChange30d": -0.05,
-      "perChange365d": -8.83
+      "perChange365d": -8.78
     },
     {
       "symbol": "HDFCSILVER",
@@ -362,7 +362,7 @@
       "nearYearHigh": 60.626740947075206,
       "nearYearLow": -3.613839612959982,
       "perChange30d": -3.22,
-      "perChange365d": -30.3
+      "perChange365d": -32.73
     },
     {
       "symbol": "JUNIORBEES",
@@ -381,7 +381,7 @@
       "nearYearHigh": 5.700450259111379,
       "nearYearLow": -22.87693329537906,
       "perChange30d": -1.03,
-      "perChange365d": 4.54
+      "perChange365d": 4.73
     },
     {
       "symbol": "GOLDETF",
@@ -400,7 +400,7 @@
       "nearYearHigh": 30.11527377521614,
       "nearYearLow": -3.490952543530218,
       "perChange30d": 0.03,
-      "perChange365d": -8.63
+      "perChange365d": -8.83
     },
     {
       "symbol": "SBIGOLD",
@@ -453,11 +453,11 @@
       "tradedValue": 205375408.0,
       "nav": 1095.2033,
       "yearHigh": 1116.58,
-      "yearLow": 1042.25,
+      "yearLow": 1042.54,
       "nearYearHigh": 1.8493972666535192,
-      "nearYearLow": -5.150395778364122,
+      "nearYearLow": -5.1211464308323995,
       "perChange30d": 0.51,
-      "perChange365d": 5.15
+      "perChange365d": 5.12
     },
     {
       "symbol": "SBINIFTY50",
@@ -514,7 +514,7 @@
       "nearYearHigh": 59.930939226519335,
       "nearYearLow": -3.4814867660697897,
       "perChange30d": -2.98,
-      "perChange365d": -29.94
+      "perChange365d": -32.36
     },
     {
       "symbol": "HDFCGOLD",
@@ -533,7 +533,7 @@
       "nearYearHigh": 30.07222586999344,
       "nearYearLow": -3.0977734753146207,
       "perChange30d": 0.12,
-      "perChange365d": -8.86
+      "perChange365d": -9.1
     },
     {
       "symbol": "PSUBNKBEES",
@@ -552,7 +552,7 @@
       "nearYearHigh": 8.63251670378619,
       "nearYearLow": -18.292964244521336,
       "perChange30d": -3.4,
-      "perChange365d": 10.97
+      "perChange365d": 11.48
     },
     {
       "symbol": "PHARMABEES",
@@ -571,7 +571,7 @@
       "nearYearHigh": 4.39657716140455,
       "nearYearLow": -49.37759336099584,
       "perChange30d": 11.6,
-      "perChange365d": 38.49
+      "perChange365d": 39.08
     },
     {
       "symbol": "HDFCSML250",
@@ -590,7 +590,7 @@
       "nearYearHigh": 5.004477690565242,
       "nearYearLow": -26.370007007708498,
       "perChange30d": 1.66,
-      "perChange365d": 7.76
+      "perChange365d": 7.82
     },
     {
       "symbol": "MON100",
@@ -609,7 +609,7 @@
       "nearYearHigh": 20.132431670893208,
       "nearYearLow": -33.068870006103005,
       "perChange30d": -4.54,
-      "perChange365d": 20.95
+      "perChange365d": 21.11
     },
     {
       "symbol": "MID150BEES",
@@ -628,7 +628,7 @@
       "nearYearHigh": 6.243172162654261,
       "nearYearLow": -21.68250800819198,
       "perChange30d": -1.0,
-      "perChange365d": 0.46
+      "perChange365d": 1.16
     },
     {
       "symbol": "METALIETF",
@@ -666,7 +666,7 @@
       "nearYearHigh": 4.464285714285714,
       "nearYearLow": -37.53213367609255,
       "perChange30d": 10.02,
-      "perChange365d": 25.73
+      "perChange365d": 25.26
     },
     {
       "symbol": "SBILIQETF",
@@ -685,7 +685,7 @@
       "nearYearHigh": 1.412026603133127,
       "nearYearLow": -6.960079840319362,
       "perChange30d": 0.5,
-      "perChange365d": 5.12
+      "perChange365d": 5.09
     },
     {
       "symbol": "SILVERCASE",
@@ -704,7 +704,7 @@
       "nearYearHigh": 60.77348066298343,
       "nearYearLow": -3.7578288100208836,
       "perChange30d": -3.31,
-      "perChange365d": -30.4
+      "perChange365d": -32.85
     },
     {
       "symbol": "SILVER",
@@ -723,7 +723,7 @@
       "nearYearHigh": 60.37537981661243,
       "nearYearLow": -3.5849852382960936,
       "perChange30d": -3.54,
-      "perChange365d": -30.0
+      "perChange365d": -32.68
     },
     {
       "symbol": "GOLDCASE",
@@ -742,7 +742,7 @@
       "nearYearHigh": 29.885468861846817,
       "nearYearLow": -3.3773087071240138,
       "perChange30d": 0.0,
-      "perChange365d": -8.88
+      "perChange365d": -8.93
     },
     {
       "symbol": "LIQUIDETF",
@@ -780,7 +780,7 @@
       "nearYearHigh": 6.568675485872925,
       "nearYearLow": -16.8368597336819,
       "perChange30d": -0.38,
-      "perChange365d": -2.39
+      "perChange365d": -2.4
     },
     {
       "symbol": "NIFTYIETF",
@@ -799,7 +799,7 @@
       "nearYearHigh": 5.533635825606623,
       "nearYearLow": -15.991118288251924,
       "perChange30d": -0.33,
-      "perChange365d": -2.43
+      "perChange365d": -2.38
     },
     {
       "symbol": "SILVERBETA",
@@ -818,7 +818,7 @@
       "nearYearHigh": 62.39266712321552,
       "nearYearLow": -3.704241719930269,
       "perChange30d": -3.33,
-      "perChange365d": 0.0
+      "perChange365d": -32.66
     },
     {
       "symbol": "LOWVOLIETF",
@@ -837,7 +837,7 @@
       "nearYearHigh": 16.449086161879897,
       "nearYearLow": -12.903225806451607,
       "perChange30d": 2.7,
-      "perChange365d": -3.15
+      "perChange365d": -3.02
     },
     {
       "symbol": "SILVER1",
@@ -856,7 +856,7 @@
       "nearYearHigh": 62.9381443298969,
       "nearYearLow": -3.9768618944323983,
       "perChange30d": -3.11,
-      "perChange365d": -92.98
+      "perChange365d": -93.25
     },
     {
       "symbol": "EBBETF0430",
@@ -875,7 +875,7 @@
       "nearYearHigh": 2.288935596350342,
       "nearYearLow": -7.304869913275517,
       "perChange30d": -0.08,
-      "perChange365d": 3.41
+      "perChange365d": 3.39
     },
     {
       "symbol": "BANKIETF",
@@ -894,7 +894,7 @@
       "nearYearHigh": 4.255003706449228,
       "nearYearLow": -26.206761774477222,
       "perChange30d": 0.31,
-      "perChange365d": 6.62
+      "perChange365d": 6.81
     },
     {
       "symbol": "PSUBANK",
@@ -913,7 +913,7 @@
       "nearYearHigh": 8.51485148514851,
       "nearYearLow": -17.97752808988766,
       "perChange30d": -3.7,
-      "perChange365d": -88.92
+      "perChange365d": -88.91
     },
     {
       "symbol": "MAFANG",
@@ -932,7 +932,7 @@
       "nearYearHigh": 24.46908842563986,
       "nearYearLow": -55.10217710698544,
       "perChange30d": 9.29,
-      "perChange365d": 36.99
+      "perChange365d": 37.69
     },
     {
       "symbol": "ITBETA",
@@ -951,7 +951,7 @@
       "nearYearHigh": 18.6832219349173,
       "nearYearLow": -23.15280035466234,
       "perChange30d": -0.93,
-      "perChange365d": 0.0
+      "perChange365d": -17.62
     },
     {
       "symbol": "HDFCLIQUID",
@@ -966,11 +966,11 @@
       "tradedValue": 48892138.6,
       "nav": null,
       "yearHigh": 1098.97,
-      "yearLow": 1009.91,
+      "yearLow": 1013.5,
       "nearYearHigh": 0.4322228996241936,
-      "nearYearLow": -8.348268657603159,
+      "nearYearLow": -7.964479526393688,
       "perChange30d": 0.51,
-      "perChange365d": 5.09
+      "perChange365d": 5.06
     },
     {
       "symbol": "BSLNIFTY",
@@ -989,7 +989,7 @@
       "nearYearHigh": 9.878787878787884,
       "nearYearLow": -15.71984435797665,
       "perChange30d": -0.17,
-      "perChange365d": -2.3
+      "perChange365d": -2.24
     },
     {
       "symbol": "SBIDEFETF",
@@ -1027,7 +1027,7 @@
       "nearYearHigh": 5.461557601393382,
       "nearYearLow": -21.389776357827465,
       "perChange30d": -1.2,
-      "perChange365d": 4.71
+      "perChange365d": 4.94
     },
     {
       "symbol": "FMCGIETF",
@@ -1046,7 +1046,7 @@
       "nearYearHigh": 13.670758365562461,
       "nearYearLow": -14.803220035778185,
       "perChange30d": -1.06,
-      "perChange365d": -13.45
+      "perChange365d": -13.06
     },
     {
       "symbol": "NIFTYETF",
@@ -1065,7 +1065,7 @@
       "nearYearHigh": 4.919107247576664,
       "nearYearLow": -22.524004267425315,
       "perChange30d": -0.21,
-      "perChange365d": -2.34
+      "perChange365d": -2.26
     },
     {
       "symbol": "MOCAPITAL",
@@ -1084,7 +1084,7 @@
       "nearYearHigh": 3.945300220056583,
       "nearYearLow": -44.9134455774247,
       "perChange30d": 5.58,
-      "perChange365d": 28.66
+      "perChange365d": 29.48
     },
     {
       "symbol": "IVZINNIFTY",
@@ -1122,7 +1122,7 @@
       "nearYearHigh": 0.0009335063431747528,
       "nearYearLow": -7.60082366531064,
       "perChange30d": 0.51,
-      "perChange365d": 4.91
+      "perChange365d": 4.88
     },
     {
       "symbol": "SMALLCAP",
@@ -1141,7 +1141,7 @@
       "nearYearHigh": 3.672821123684722,
       "nearYearLow": -29.941081949651846,
       "perChange30d": 1.68,
-      "perChange365d": 9.28
+      "perChange365d": 8.98
     },
     {
       "symbol": "GOLDAXIS",
@@ -1179,7 +1179,7 @@
       "nearYearHigh": 6.878306878306883,
       "nearYearLow": -16.734693877551006,
       "perChange30d": -1.08,
-      "perChange365d": 0.48
+      "perChange365d": 0.84
     },
     {
       "symbol": "SILVERAXIS",
@@ -1217,7 +1217,7 @@
       "nearYearHigh": 2.4804177545691957,
       "nearYearLow": -7.289048473967675,
       "perChange30d": 0.37,
-      "perChange365d": 3.14
+      "perChange365d": 2.33
     },
     {
       "symbol": "ELIQUID",
@@ -1236,7 +1236,7 @@
       "nearYearHigh": 0.15105315006801145,
       "nearYearLow": -5.3702970297029715,
       "perChange30d": 0.51,
-      "perChange365d": 5.22
+      "perChange365d": 5.19
     },
     {
       "symbol": "ICICIB22",
@@ -1255,7 +1255,7 @@
       "nearYearHigh": 10.992366412213745,
       "nearYearLow": -11.739338763775756,
       "perChange30d": 0.0,
-      "perChange365d": -0.15
+      "perChange365d": -0.21
     },
     {
       "symbol": "LICMFGOLD",
@@ -1274,7 +1274,7 @@
       "nearYearHigh": 30.648148148148152,
       "nearYearLow": -3.3578656853725772,
       "perChange30d": 0.27,
-      "perChange365d": -99.09
+      "perChange365d": -99.1
     },
     {
       "symbol": "GOLDADD",
@@ -1293,7 +1293,7 @@
       "nearYearHigh": 33.09392265193371,
       "nearYearLow": -3.681506849315066,
       "perChange30d": 0.0,
-      "perChange365d": -90.85
+      "perChange365d": -90.87
     },
     {
       "symbol": "ALPHA",
@@ -1312,7 +1312,7 @@
       "nearYearHigh": 6.943694909156335,
       "nearYearLow": -23.166666666666657,
       "perChange30d": 2.73,
-      "perChange365d": 5.46
+      "perChange365d": 5.65
     },
     {
       "symbol": "LIQUIDSHRI",
@@ -1327,11 +1327,11 @@
       "tradedValue": 25865384.52,
       "nav": 1136.8568,
       "yearHigh": 1137.55,
-      "yearLow": 1084.73,
+      "yearLow": 1085.01,
       "nearYearHigh": 0.0017581644762851576,
-      "nearYearLow": -4.867570731887193,
+      "nearYearLow": -4.840508382411221,
       "perChange30d": 0.48,
-      "perChange365d": 4.87
+      "perChange365d": 4.84
     },
     {
       "symbol": "SBIBANKNIF",
@@ -1369,7 +1369,7 @@
       "nearYearHigh": 14.992993928071,
       "nearYearLow": -25.51724137931034,
       "perChange30d": -1.33,
-      "perChange365d": 3.46
+      "perChange365d": 3.81
     },
     {
       "symbol": "GROWWSLVR",
@@ -1388,7 +1388,7 @@
       "nearYearHigh": 60.110192837465554,
       "nearYearLow": -3.281027104136953,
       "perChange30d": -3.47,
-      "perChange365d": -93.03
+      "perChange365d": -93.27
     },
     {
       "symbol": "INSURADD",
@@ -1426,7 +1426,7 @@
       "nearYearHigh": 43.431833445265276,
       "nearYearLow": -29.584615384615393,
       "perChange30d": -3.64,
-      "perChange365d": 17.63
+      "perChange365d": 17.74
     },
     {
       "symbol": "DEFENCE",
@@ -1464,7 +1464,7 @@
       "nearYearHigh": 29.84806718379383,
       "nearYearLow": -3.2845681925436563,
       "perChange30d": 0.02,
-      "perChange365d": -6.13
+      "perChange365d": -9.04
     },
     {
       "symbol": "MOREALTY",
@@ -1483,7 +1483,7 @@
       "nearYearHigh": 8.07403701850926,
       "nearYearLow": -43.56249999999999,
       "perChange30d": -2.7,
-      "perChange365d": 3.77
+      "perChange365d": 3.27
     },
     {
       "symbol": "METAL",
@@ -1498,11 +1498,11 @@
       "tradedValue": 18817456.35,
       "nav": 11.5639,
       "yearHigh": 14.18,
-      "yearLow": 10.72,
+      "yearLow": 10.76,
       "nearYearHigh": 18.547249647390682,
-      "nearYearLow": -7.742537313432836,
+      "nearYearLow": -7.342007434944246,
       "perChange30d": -3.43,
-      "perChange365d": 7.15
+      "perChange365d": 6.95
     },
     {
       "symbol": "BANKNIFTY1",
@@ -1521,7 +1521,7 @@
       "nearYearHigh": 5.204407074514356,
       "nearYearLow": -26.45523109649971,
       "perChange30d": 0.49,
-      "perChange365d": -89.33
+      "perChange365d": -89.31
     },
     {
       "symbol": "NEXT50",
@@ -1540,7 +1540,7 @@
       "nearYearHigh": 5.610972568578556,
       "nearYearLow": -20.236628849270666,
       "perChange30d": -0.86,
-      "perChange365d": 4.62
+      "perChange365d": 4.82
     },
     {
       "symbol": "AUTOIETF",
@@ -1559,7 +1559,7 @@
       "nearYearHigh": 7.692307692307698,
       "nearYearLow": -20.0,
       "perChange30d": -1.66,
-      "perChange365d": 1.43
+      "perChange365d": 1.33
     },
     {
       "symbol": "SILVERADD",
@@ -1578,7 +1578,7 @@
       "nearYearHigh": 63.76923076923076,
       "nearYearLow": -3.592375366568916,
       "perChange30d": -3.68,
-      "perChange365d": -93.06
+      "perChange365d": -93.32
     },
     {
       "symbol": "INSUREIETF",
@@ -1616,7 +1616,7 @@
       "nearYearHigh": 3.6666666666666683,
       "nearYearLow": -7.209677419354837,
       "perChange30d": 0.41,
-      "perChange365d": 5.11
+      "perChange365d": 4.61
     },
     {
       "symbol": "MONQ50",
@@ -1635,7 +1635,7 @@
       "nearYearHigh": 55.49693849445963,
       "nearYearLow": -128.29040321704161,
       "perChange30d": -2.84,
-      "perChange365d": 113.37
+      "perChange365d": 113.24
     },
     {
       "symbol": "GROWWRAIL",
@@ -1654,7 +1654,7 @@
       "nearYearHigh": 31.64625850340136,
       "nearYearLow": -3.119868637110023,
       "perChange30d": -3.84,
-      "perChange365d": -27.45
+      "perChange365d": -27.6
     },
     {
       "symbol": "NIFTY1",
@@ -1673,7 +1673,7 @@
       "nearYearHigh": 4.859395621129577,
       "nearYearLow": -14.848856209150311,
       "perChange30d": -0.15,
-      "perChange365d": -2.57
+      "perChange365d": -2.43
     },
     {
       "symbol": "AUTOBEES",
@@ -1692,7 +1692,7 @@
       "nearYearHigh": 6.7675954259945215,
       "nearYearLow": -19.356701030927834,
       "perChange30d": -1.81,
-      "perChange365d": 1.16
+      "perChange365d": 1.24
     },
     {
       "symbol": "HEALTHIETF",
@@ -1711,7 +1711,7 @@
       "nearYearHigh": 1.6500000000000057,
       "nearYearLow": -41.86801298232959,
       "perChange30d": 9.34,
-      "perChange365d": 29.73
+      "perChange365d": 30.08
     },
     {
       "symbol": "CHEMICAL",
@@ -1730,7 +1730,7 @@
       "nearYearHigh": 8.805031446540882,
       "nearYearLow": -18.367346938775512,
       "perChange30d": 1.44,
-      "perChange365d": -0.89
+      "perChange365d": -0.38
     },
     {
       "symbol": "TNIDETF",
@@ -1744,12 +1744,12 @@
       "volume": 152557.0,
       "tradedValue": 13716399.87,
       "nav": 91.9762,
-      "yearHigh": 103.26,
+      "yearHigh": 102.31,
       "yearLow": 74.5,
-      "nearYearHigh": 13.00600426108852,
+      "nearYearHigh": 12.19822109275731,
       "nearYearLow": -20.577181208053688,
       "perChange30d": 0.06,
-      "perChange365d": -10.86
+      "perChange365d": -10.34
     },
     {
       "symbol": "HNGSNGBEES",
@@ -1768,7 +1768,7 @@
       "nearYearHigh": 26.31578947368421,
       "nearYearLow": -2.878659055022476,
       "perChange30d": 0.56,
-      "perChange365d": -15.53
+      "perChange365d": -15.57
     },
     {
       "symbol": "GROWWLIQID",
@@ -1787,7 +1787,7 @@
       "nearYearHigh": 1.611631777174392,
       "nearYearLow": -6.182058795727377,
       "perChange30d": 0.48,
-      "perChange365d": 4.84
+      "perChange365d": 4.81
     },
     {
       "symbol": "SILVERAG",
@@ -1806,7 +1806,7 @@
       "nearYearHigh": 61.97631578947368,
       "nearYearLow": -3.7630161579892345,
       "perChange30d": -3.37,
-      "perChange365d": -29.92
+      "perChange365d": -32.45
     },
     {
       "symbol": "POWERIETF",
@@ -1844,7 +1844,7 @@
       "nearYearHigh": 20.42889390519187,
       "nearYearLow": -23.510861948142963,
       "perChange30d": -0.93,
-      "perChange365d": -17.95
+      "perChange365d": -17.45
     },
     {
       "symbol": "NEXT50BETA",
@@ -1863,7 +1863,7 @@
       "nearYearHigh": 5.829596412556056,
       "nearYearLow": -20.764687597140192,
       "perChange30d": -0.68,
-      "perChange365d": 0.0
+      "perChange365d": 5.03
     },
     {
       "symbol": "GROWWDEFNC",
@@ -1882,7 +1882,7 @@
       "nearYearHigh": 4.781032624669341,
       "nearYearLow": -35.399832822513225,
       "perChange30d": 10.01,
-      "perChange365d": 25.51
+      "perChange365d": 25.18
     },
     {
       "symbol": "ITETF",
@@ -1901,7 +1901,7 @@
       "nearYearHigh": 20.06187529747739,
       "nearYearLow": -23.401910360029408,
       "perChange30d": -1.0,
-      "perChange365d": -18.11
+      "perChange365d": -17.53
     },
     {
       "symbol": "GROWWHOSPI",
@@ -1939,7 +1939,7 @@
       "nearYearHigh": 32.69921033740129,
       "nearYearLow": -2.8524410312671398,
       "perChange30d": -10.24,
-      "perChange365d": -26.15
+      "perChange365d": -27.01
     },
     {
       "symbol": "GOLDBETA",
@@ -1958,7 +1958,7 @@
       "nearYearHigh": 29.862738533645793,
       "nearYearLow": -3.8156590683845333,
       "perChange30d": 0.1,
-      "perChange365d": 0.0
+      "perChange365d": -9.16
     },
     {
       "symbol": "DEFENCBEES",
@@ -1972,10 +1972,10 @@
       "volume": 111713.0,
       "tradedValue": 10970216.6,
       "nav": 99.1734,
-      "yearHigh": 0.0,
-      "yearLow": 0.0,
-      "nearYearHigh": null,
-      "nearYearLow": null,
+      "yearHigh": 99.47,
+      "yearLow": 94.7,
+      "nearYearHigh": 0.0,
+      "nearYearLow": -5.036958817317841,
       "perChange30d": 0.0,
       "perChange365d": 0.0
     },
@@ -2015,7 +2015,7 @@
       "nearYearHigh": 6.611822059719688,
       "nearYearLow": -17.88461538461538,
       "perChange30d": 1.45,
-      "perChange365d": -4.3
+      "perChange365d": -3.97
     },
     {
       "symbol": "GROWWGOLD",
@@ -2034,7 +2034,7 @@
       "nearYearHigh": 32.05555555555556,
       "nearYearLow": -4.173764906303239,
       "perChange30d": -0.49,
-      "perChange365d": -90.96
+      "perChange365d": -90.93
     },
     {
       "symbol": "EBBETF0431",
@@ -2053,7 +2053,7 @@
       "nearYearHigh": 3.2556155814614827,
       "nearYearLow": -4.09519022748629,
       "perChange30d": -0.82,
-      "perChange365d": 2.75
+      "perChange365d": 2.61
     },
     {
       "symbol": "SML100CASE",
@@ -2072,7 +2072,7 @@
       "nearYearHigh": 5.620805369127517,
       "nearYearLow": -32.35294117647059,
       "perChange30d": 2.47,
-      "perChange365d": 12.45
+      "perChange365d": 12.0
     },
     {
       "symbol": "NIFTYBETA",
@@ -2091,7 +2091,7 @@
       "nearYearHigh": 5.1351351351351315,
       "nearYearLow": -14.659044507962435,
       "perChange30d": -0.24,
-      "perChange365d": 0.0
+      "perChange365d": -2.4
     },
     {
       "symbol": "MOMENTUM50",
@@ -2110,7 +2110,7 @@
       "nearYearHigh": 2.358406289083438,
       "nearYearLow": -21.55249110320284,
       "perChange30d": 3.54,
-      "perChange365d": 3.07
+      "perChange365d": 3.05
     },
     {
       "symbol": "TOP100CASE",
@@ -2129,7 +2129,7 @@
       "nearYearHigh": 4.8401037165082155,
       "nearYearLow": -16.139240506329106,
       "perChange30d": -0.63,
-      "perChange365d": -1.53
+      "perChange365d": -1.44
     },
     {
       "symbol": "ABSLLIQUID",
@@ -2181,10 +2181,10 @@
       "volume": 122886.0,
       "tradedValue": 8114162.58,
       "nav": 66.4148,
-      "yearHigh": 67.8,
-      "yearLow": 65.5,
-      "nearYearHigh": 2.7138643067846657,
-      "nearYearLow": -0.7022900763358683,
+      "yearHigh": 70.32,
+      "yearLow": 56.15,
+      "nearYearHigh": 6.2002275312855515,
+      "nearYearLow": -17.47105966162065,
       "perChange30d": 0.0,
       "perChange365d": 0.0
     },
@@ -2205,7 +2205,7 @@
       "nearYearHigh": 6.832797427652731,
       "nearYearLow": -16.54097536450477,
       "perChange30d": -1.11,
-      "perChange365d": 0.17
+      "perChange365d": 0.74
     },
     {
       "symbol": "GROWWCAPM",
@@ -2224,7 +2224,7 @@
       "nearYearHigh": 4.642593957258664,
       "nearYearLow": -61.34663341645886,
       "perChange30d": 5.67,
-      "perChange365d": 29.38
+      "perChange365d": 29.64
     },
     {
       "symbol": "ALPL30IETF",
@@ -2243,7 +2243,7 @@
       "nearYearHigh": 5.519369214946873,
       "nearYearLow": -13.182751540041055,
       "perChange30d": -0.5,
-      "perChange365d": -1.39
+      "perChange365d": -1.28
     },
     {
       "symbol": "HDFCMID150",
@@ -2262,7 +2262,7 @@
       "nearYearHigh": 9.801587301587297,
       "nearYearLow": -17.044284243048395,
       "perChange30d": -0.92,
-      "perChange365d": 0.04
+      "perChange365d": 0.49
     },
     {
       "symbol": "MID150CASE",
@@ -2281,7 +2281,7 @@
       "nearYearHigh": 13.076923076923073,
       "nearYearLow": -17.341640706126686,
       "perChange30d": -0.88,
-      "perChange365d": 0.99
+      "perChange365d": 1.44
     },
     {
       "symbol": "LIQUIDBETA",
@@ -2319,7 +2319,7 @@
       "nearYearHigh": 3.5050950885715926,
       "nearYearLow": -4.805147798109793,
       "perChange30d": 0.05,
-      "perChange365d": 2.55
+      "perChange365d": 2.57
     },
     {
       "symbol": "BSE500IETF",
@@ -2338,7 +2338,7 @@
       "nearYearHigh": 2.5647058823529494,
       "nearYearLow": -20.028985507246368,
       "perChange30d": -0.2,
-      "perChange365d": 0.12
+      "perChange365d": -0.07
     },
     {
       "symbol": "NIF100BEES",
@@ -2357,7 +2357,7 @@
       "nearYearHigh": 4.722594847452969,
       "nearYearLow": -15.416666666666666,
       "perChange30d": -0.51,
-      "perChange365d": -1.75
+      "perChange365d": -1.71
     },
     {
       "symbol": "MONIFTY500",
@@ -2376,7 +2376,7 @@
       "nearYearHigh": 13.826025459688825,
       "nearYearLow": -17.445783132530124,
       "perChange30d": -0.53,
-      "perChange365d": -0.29
+      "perChange365d": -0.12
     },
     {
       "symbol": "GROWWPOWER",
@@ -2414,7 +2414,7 @@
       "nearYearHigh": 20.229265003371545,
       "nearYearLow": -24.35178696566224,
       "perChange30d": -0.87,
-      "perChange365d": -17.69
+      "perChange365d": -17.36
     },
     {
       "symbol": "GROWWNIFTY",
@@ -2452,7 +2452,7 @@
       "nearYearHigh": 5.851770550517026,
       "nearYearLow": -16.31458749643162,
       "perChange30d": 0.82,
-      "perChange365d": 4.99
+      "perChange365d": 5.05
     },
     {
       "symbol": "MOMMIDCAP",
@@ -2490,7 +2490,7 @@
       "nearYearHigh": 4.6159267089499725,
       "nearYearLow": -18.728070175438592,
       "perChange30d": -1.18,
-      "perChange365d": -0.67
+      "perChange365d": -0.64
     },
     {
       "symbol": "TOP10ADD",
@@ -2509,7 +2509,7 @@
       "nearYearHigh": 6.842003105590073,
       "nearYearLow": -17.735802771985764,
       "perChange30d": -1.19,
-      "perChange365d": -7.52
+      "perChange365d": -7.88
     },
     {
       "symbol": "BANKETF",
@@ -2528,7 +2528,7 @@
       "nearYearHigh": 6.265411833369819,
       "nearYearLow": -26.705587660992876,
       "perChange30d": 0.35,
-      "perChange365d": 6.78
+      "perChange365d": 6.93
     },
     {
       "symbol": "AONESILVER",
@@ -2585,7 +2585,7 @@
       "nearYearHigh": 30.28846153846154,
       "nearYearLow": -4.617604617604615,
       "perChange30d": 0.65,
-      "perChange365d": -99.09
+      "perChange365d": -99.08
     },
     {
       "symbol": "SENSEXIETF",
@@ -2604,7 +2604,7 @@
       "nearYearHigh": 3.935008885503935,
       "nearYearLow": -29.41176470588235,
       "perChange30d": -0.49,
-      "perChange365d": -3.02
+      "perChange365d": -2.99
     },
     {
       "symbol": "MOSMALL250",
@@ -2623,7 +2623,7 @@
       "nearYearHigh": 7.6367389060887545,
       "nearYearLow": -25.87904360056257,
       "perChange30d": 1.07,
-      "perChange365d": 7.49
+      "perChange365d": 7.43
     },
     {
       "symbol": "MOLOWVOL",
@@ -2642,7 +2642,7 @@
       "nearYearHigh": 16.15973995820757,
       "nearYearLow": -9.957369062119353,
       "perChange30d": 0.03,
-      "perChange365d": -7.2
+      "perChange365d": -7.29
     },
     {
       "symbol": "MOVALUE",
@@ -2661,7 +2661,7 @@
       "nearYearHigh": 14.591908053117967,
       "nearYearLow": -6.776699029126218,
       "perChange30d": -2.97,
-      "perChange365d": -3.9
+      "perChange365d": -3.3
     },
     {
       "symbol": "MIDSMALL",
@@ -2680,7 +2680,7 @@
       "nearYearHigh": 2.971216341689882,
       "nearYearLow": -23.2020749823155,
       "perChange30d": 1.89,
-      "perChange365d": 7.66
+      "perChange365d": 8.08
     },
     {
       "symbol": "HEALTHY",
@@ -2699,7 +2699,7 @@
       "nearYearHigh": 2.281746031746036,
       "nearYearLow": -45.0662739322533,
       "perChange30d": 9.52,
-      "perChange365d": 29.73
+      "perChange365d": 29.99
     },
     {
       "symbol": "INFRAIETF",
@@ -2718,7 +2718,7 @@
       "nearYearHigh": 9.423076923076922,
       "nearYearLow": -8.575380359612721,
       "perChange30d": -4.07,
-      "perChange365d": -4.9
+      "perChange365d": -4.65
     },
     {
       "symbol": "NIFTYCASE",
@@ -2737,7 +2737,7 @@
       "nearYearHigh": 12.144702842377262,
       "nearYearLow": -15.384615384615378,
       "perChange30d": -0.1,
-      "perChange365d": -1.92
+      "perChange365d": -2.02
     },
     {
       "symbol": "BFSI",
@@ -2775,7 +2775,7 @@
       "nearYearHigh": 62.05194805194805,
       "nearYearLow": -3.032440056417477,
       "perChange30d": -3.73,
-      "perChange365d": -30.58
+      "perChange365d": -32.1
     },
     {
       "symbol": "AONELIQUID",
@@ -2794,7 +2794,7 @@
       "nearYearHigh": 1.2361743656473707,
       "nearYearLow": -5.298855447223399,
       "perChange30d": 0.5,
-      "perChange365d": 5.12
+      "perChange365d": 5.09
     },
     {
       "symbol": "HDFCNEXT50",
@@ -2851,7 +2851,7 @@
       "nearYearHigh": 34.01015228426397,
       "nearYearLow": -6.074342701722575,
       "perChange30d": -0.26,
-      "perChange365d": -8.85
+      "perChange365d": -8.99
     },
     {
       "symbol": "NV20IETF",
@@ -2889,7 +2889,7 @@
       "nearYearHigh": 9.552757273122026,
       "nearYearLow": -9.920844327176775,
       "perChange30d": -0.43,
-      "perChange365d": -7.65
+      "perChange365d": -7.49
     },
     {
       "symbol": "IVZSILVER",
@@ -2927,7 +2927,7 @@
       "nearYearHigh": 11.76390773405699,
       "nearYearLow": -26.76413255360625,
       "perChange30d": 0.32,
-      "perChange365d": 0.0
+      "perChange365d": 6.71
     },
     {
       "symbol": "MOMENTUM",
@@ -2946,7 +2946,7 @@
       "nearYearHigh": 7.393939393939397,
       "nearYearLow": -12.975970425138623,
       "perChange30d": 0.3,
-      "perChange365d": -4.14
+      "perChange365d": -4.02
     },
     {
       "symbol": "ALPHAETF",
@@ -2965,7 +2965,7 @@
       "nearYearHigh": 6.374501992031865,
       "nearYearLow": -18.57798165137615,
       "perChange30d": -1.03,
-      "perChange365d": 2.37
+      "perChange365d": 2.99
     },
     {
       "symbol": "LOWVOL1",
@@ -3003,7 +3003,7 @@
       "nearYearHigh": 20.357142857142854,
       "nearYearLow": -13.775510204081629,
       "perChange30d": -3.22,
-      "perChange365d": -8.78
+      "perChange365d": -8.18
     },
     {
       "symbol": "PSUBNKIETF",
@@ -3022,7 +3022,7 @@
       "nearYearHigh": 10.567307692307688,
       "nearYearLow": -17.214870825456853,
       "perChange30d": -3.88,
-      "perChange365d": 10.69
+      "perChange365d": 10.92
     },
     {
       "symbol": "SILVERBND",
@@ -3041,7 +3041,7 @@
       "nearYearHigh": 61.56812339331619,
       "nearYearLow": -3.388658367911484,
       "perChange30d": -3.66,
-      "perChange365d": -30.24
+      "perChange365d": -31.82
     },
     {
       "symbol": "SENSEXETF",
@@ -3060,7 +3060,7 @@
       "nearYearHigh": 4.761371274927178,
       "nearYearLow": -17.352291551628944,
       "perChange30d": -0.13,
-      "perChange365d": -3.01
+      "perChange365d": -2.89
     },
     {
       "symbol": "FINIETF",
@@ -3079,7 +3079,7 @@
       "nearYearHigh": 5.6712962962962985,
       "nearYearLow": -18.97810218978103,
       "perChange30d": -1.16,
-      "perChange365d": -1.16
+      "perChange365d": -1.22
     },
     {
       "symbol": "QGOLDHALF",
@@ -3098,7 +3098,7 @@
       "nearYearHigh": 31.151045494020977,
       "nearYearLow": -3.629964806435394,
       "perChange30d": 0.08,
-      "perChange365d": -8.69
+      "perChange365d": -9.41
     },
     {
       "symbol": "MIDBANKADD",
@@ -3136,7 +3136,7 @@
       "nearYearHigh": 7.101616628175522,
       "nearYearLow": -22.824427480916032,
       "perChange30d": -0.16,
-      "perChange365d": 2.04
+      "perChange365d": 2.23
     },
     {
       "symbol": "SBIPSUBNK",
@@ -3174,7 +3174,7 @@
       "nearYearHigh": 60.57866666666666,
       "nearYearLow": -4.695467422096335,
       "perChange30d": -3.47,
-      "perChange365d": -29.63
+      "perChange365d": -32.12
     },
     {
       "symbol": "NIF100IETF",
@@ -3193,7 +3193,7 @@
       "nearYearHigh": 5.18134715025906,
       "nearYearLow": -27.30434782608696,
       "perChange30d": -0.34,
-      "perChange365d": -1.45
+      "perChange365d": -1.72
     },
     {
       "symbol": "HDFCNIFIT",
@@ -3212,7 +3212,7 @@
       "nearYearHigh": 19.3853427895981,
       "nearYearLow": -24.816983894582727,
       "perChange30d": -0.97,
-      "perChange365d": -18.05
+      "perChange365d": -17.66
     },
     {
       "symbol": "EVINDIA",
@@ -3231,7 +3231,7 @@
       "nearYearHigh": 7.848173515981736,
       "nearYearLow": -23.244274809160306,
       "perChange30d": -0.31,
-      "perChange365d": 2.06
+      "perChange365d": 2.41
     },
     {
       "symbol": "INFRABEES",
@@ -3250,7 +3250,7 @@
       "nearYearHigh": 6.216242757537067,
       "nearYearLow": -9.600045905778387,
       "perChange30d": -4.11,
-      "perChange365d": -4.83
+      "perChange365d": -4.41
     },
     {
       "symbol": "MIDQ50ADD",
@@ -3269,7 +3269,7 @@
       "nearYearHigh": 9.073433294886593,
       "nearYearLow": -12.619047619047613,
       "perChange30d": -2.19,
-      "perChange365d": -90.52
+      "perChange365d": -90.48
     },
     {
       "symbol": "GROWWNET",
@@ -3288,7 +3288,7 @@
       "nearYearHigh": 7.485281749369222,
       "nearYearLow": -38.71374527112232,
       "perChange30d": 5.75,
-      "perChange365d": 3.66
+      "perChange365d": 4.05
     },
     {
       "symbol": "AONENIFTY",
@@ -3307,7 +3307,7 @@
       "nearYearHigh": 13.166666666666666,
       "nearYearLow": -22.58823529411765,
       "perChange30d": -0.1,
-      "perChange365d": -2.34
+      "perChange365d": -2.43
     },
     {
       "symbol": "HDFCSENSEX",
@@ -3326,7 +3326,7 @@
       "nearYearHigh": 3.384458077709614,
       "nearYearLow": -20.461499235084137,
       "perChange30d": 0.13,
-      "perChange365d": -2.72
+      "perChange365d": -2.57
     },
     {
       "symbol": "SMALL250",
@@ -3345,7 +3345,7 @@
       "nearYearHigh": 10.025062656641605,
       "nearYearLow": -26.765536723163834,
       "perChange30d": 1.24,
-      "perChange365d": 7.87
+      "perChange365d": 7.94
     },
     {
       "symbol": "COMMOIETF",
@@ -3364,7 +3364,7 @@
       "nearYearHigh": 16.15412445730825,
       "nearYearLow": -4.544941919476712,
       "perChange30d": -4.2,
-      "perChange365d": -2.93
+      "perChange365d": -2.71
     },
     {
       "symbol": "MOTOUR",
@@ -3383,7 +3383,7 @@
       "nearYearHigh": 6.978615773741097,
       "nearYearLow": -26.421874999999993,
       "perChange30d": -3.15,
-      "perChange365d": -6.02
+      "perChange365d": -5.47
     },
     {
       "symbol": "MOENERGY",
@@ -3402,7 +3402,7 @@
       "nearYearHigh": 15.906976744186055,
       "nearYearLow": -9.575757575757565,
       "perChange30d": -2.37,
-      "perChange365d": 2.52
+      "perChange365d": 1.83
     },
     {
       "symbol": "VAL30IETF",
@@ -3421,7 +3421,7 @@
       "nearYearHigh": 15.87570621468926,
       "nearYearLow": -8.369723435225621,
       "perChange30d": -2.12,
-      "perChange365d": 0.54
+      "perChange365d": 1.03
     },
     {
       "symbol": "CEMNTGROWW",
@@ -3459,7 +3459,7 @@
       "nearYearHigh": 6.302396686063714,
       "nearYearLow": -20.405576679340932,
       "perChange30d": -2.87,
-      "perChange365d": 11.99
+      "perChange365d": 12.11
     },
     {
       "symbol": "DIVOPPBEES",
@@ -3478,7 +3478,7 @@
       "nearYearHigh": 11.872775289929962,
       "nearYearLow": -8.97344881442566,
       "perChange30d": -1.98,
-      "perChange365d": -8.85
+      "perChange365d": -8.64
     },
     {
       "symbol": "HDFCMOMENT",
@@ -3497,7 +3497,7 @@
       "nearYearHigh": 6.805640711220107,
       "nearYearLow": -12.053077773682269,
       "perChange30d": 1.16,
-      "perChange365d": -4.22
+      "perChange365d": -4.01
     },
     {
       "symbol": "MOGOLD",
@@ -3516,7 +3516,7 @@
       "nearYearHigh": 29.571428571428573,
       "nearYearLow": -4.360711261642681,
       "perChange30d": -0.24,
-      "perChange365d": -8.64
+      "perChange365d": -9.14
     },
     {
       "symbol": "LIQUIDSBI",
@@ -3554,7 +3554,7 @@
       "nearYearHigh": 6.540100156962394,
       "nearYearLow": -16.750700280112056,
       "perChange30d": 1.84,
-      "perChange365d": -3.84
+      "perChange365d": -3.72
     },
     {
       "symbol": "MIDCAP",
@@ -3573,7 +3573,7 @@
       "nearYearHigh": 6.279190451478987,
       "nearYearLow": -20.31978680879413,
       "perChange30d": 0.0,
-      "perChange365d": -89.79
+      "perChange365d": -89.71
     },
     {
       "symbol": "MID150",
@@ -3592,7 +3592,7 @@
       "nearYearHigh": 7.334669338677348,
       "nearYearLow": -21.876647337901964,
       "perChange30d": -1.3,
-      "perChange365d": 0.66
+      "perChange365d": 1.07
     },
     {
       "symbol": "EMULTIMQ",
@@ -3611,7 +3611,7 @@
       "nearYearHigh": 4.9655172413793025,
       "nearYearLow": -14.041379310344837,
       "perChange30d": 2.18,
-      "perChange365d": -2.51
+      "perChange365d": -2.11
     },
     {
       "symbol": "MIDSELIETF",
@@ -3630,7 +3630,7 @@
       "nearYearHigh": 4.156479217603902,
       "nearYearLow": -34.70790378006873,
       "perChange30d": 1.24,
-      "perChange365d": 4.87
+      "perChange365d": 5.6
     },
     {
       "symbol": "TWCGOLDETF",
@@ -3687,7 +3687,7 @@
       "nearYearHigh": 9.250000000000007,
       "nearYearLow": -13.004903105300006,
       "perChange30d": -0.77,
-      "perChange365d": -6.89
+      "perChange365d": -6.9
     },
     {
       "symbol": "HDFCPSUBK",
@@ -3706,7 +3706,7 @@
       "nearYearHigh": 9.530319304755386,
       "nearYearLow": -19.394329896907234,
       "perChange30d": -3.6,
-      "perChange365d": 10.34
+      "perChange365d": 10.84
     },
     {
       "symbol": "MOHEALTH",
@@ -3725,7 +3725,7 @@
       "nearYearHigh": 2.635067948293012,
       "nearYearLow": -44.030399607747,
       "perChange30d": 9.11,
-      "perChange365d": 31.55
+      "perChange365d": 31.93
     },
     {
       "symbol": "BBETF0432",
@@ -3744,7 +3744,7 @@
       "nearYearHigh": 2.8701015965166876,
       "nearYearLow": -3.674642334296408,
       "perChange30d": -0.2,
-      "perChange365d": 2.59
+      "perChange365d": 2.42
     },
     {
       "symbol": "EQUAL50ADD",
@@ -3763,7 +3763,7 @@
       "nearYearHigh": 3.0387811634349107,
       "nearYearLow": -14.846774722750839,
       "perChange30d": -0.53,
-      "perChange365d": 1.42
+      "perChange365d": 1.6
     },
     {
       "symbol": "SBIQUALITY",
@@ -3801,7 +3801,7 @@
       "nearYearHigh": 11.616054363983867,
       "nearYearLow": -31.91759112519809,
       "perChange30d": -0.94,
-      "perChange365d": -0.6
+      "perChange365d": -0.66
     },
     {
       "symbol": "NIFTYADD",
@@ -3820,7 +3820,7 @@
       "nearYearHigh": 5.777918960892279,
       "nearYearLow": -14.748108665749657,
       "perChange30d": -0.53,
-      "perChange365d": -2.44
+      "perChange365d": -2.33
     },
     {
       "symbol": "NEXT50ETF",
@@ -3858,7 +3858,7 @@
       "nearYearHigh": 5.0,
       "nearYearLow": -16.385911179173053,
       "perChange30d": -0.34,
-      "perChange365d": -0.39
+      "perChange365d": -0.44
     },
     {
       "symbol": "NIFTYJBLK",
@@ -3896,7 +3896,7 @@
       "nearYearHigh": 59.614525139664806,
       "nearYearLow": -3.2714285714285802,
       "perChange30d": -3.61,
-      "perChange365d": -30.35
+      "perChange365d": -32.54
     },
     {
       "symbol": "SBIMIDMOM",
@@ -3934,7 +3934,7 @@
       "nearYearHigh": 11.148313724023122,
       "nearYearLow": -14.87823163800817,
       "perChange30d": 2.11,
-      "perChange365d": -8.89
+      "perChange365d": -8.69
     },
     {
       "symbol": "BANKCASE",
@@ -4048,7 +4048,7 @@
       "nearYearHigh": 32.657474993241415,
       "nearYearLow": -4.182350480970306,
       "perChange30d": 0.16,
-      "perChange365d": -8.72
+      "perChange365d": -8.85
     },
     {
       "symbol": "GROWWMETAL",
@@ -4067,7 +4067,7 @@
       "nearYearHigh": 18.513011152416347,
       "nearYearLow": -9.272183449651061,
       "perChange30d": -3.37,
-      "perChange365d": 6.35
+      "perChange365d": 6.25
     },
     {
       "symbol": "EVIETF",
@@ -4086,7 +4086,7 @@
       "nearYearHigh": 11.08333333333334,
       "nearYearLow": -21.803652968036516,
       "perChange30d": -0.37,
-      "perChange365d": 1.71
+      "perChange365d": 2.06
     },
     {
       "symbol": "MNC",
@@ -4105,7 +4105,7 @@
       "nearYearHigh": 12.23001402524544,
       "nearYearLow": -12.432626661875679,
       "perChange30d": -0.79,
-      "perChange365d": 0.68
+      "perChange365d": 0.74
     },
     {
       "symbol": "BANK10BETF",
@@ -4162,7 +4162,7 @@
       "nearYearHigh": 11.217391304347819,
       "nearYearLow": -9.549356223175971,
       "perChange30d": -0.39,
-      "perChange365d": -7.99
+      "perChange365d": -7.65
     },
     {
       "symbol": "SILVER001",
@@ -4200,7 +4200,7 @@
       "nearYearHigh": 30.54507104795737,
       "nearYearLow": -8.648085438916379,
       "perChange30d": -0.02,
-      "perChange365d": -10.06
+      "perChange365d": -9.03
     },
     {
       "symbol": "INTERNET",
@@ -4219,7 +4219,7 @@
       "nearYearHigh": 6.265822784810128,
       "nearYearLow": -38.15298507462686,
       "perChange30d": 4.81,
-      "perChange365d": 3.35
+      "perChange365d": 3.71
     },
     {
       "symbol": "SBISMLETF",
@@ -4257,7 +4257,7 @@
       "nearYearHigh": 4.901673026122694,
       "nearYearLow": -26.56249999999999,
       "perChange30d": 0.51,
-      "perChange365d": 6.75
+      "perChange365d": 6.92
     },
     {
       "symbol": "GROWWMOM50",
@@ -4276,7 +4276,7 @@
       "nearYearHigh": 3.6363636363636354,
       "nearYearLow": -22.039473684210545,
       "perChange30d": 3.83,
-      "perChange365d": 3.35
+      "perChange365d": 3.25
     },
     {
       "symbol": "ITADD",
@@ -4295,7 +4295,7 @@
       "nearYearHigh": 17.724236641221374,
       "nearYearLow": -26.94147957305852,
       "perChange30d": -1.06,
-      "perChange365d": -17.81
+      "perChange365d": -17.26
     },
     {
       "symbol": "EENERGY",
@@ -4333,7 +4333,7 @@
       "nearYearHigh": 5.011746280344548,
       "nearYearLow": -26.35416666666668,
       "perChange30d": -0.17,
-      "perChange365d": -0.08
+      "perChange365d": 0.25
     },
     {
       "symbol": "MULTICAP",
@@ -4352,7 +4352,7 @@
       "nearYearHigh": 5.707890318970339,
       "nearYearLow": -18.661971830985934,
       "perChange30d": 0.12,
-      "perChange365d": 1.57
+      "perChange365d": 1.63
     },
     {
       "symbol": "GROWWCHEM",
@@ -4390,7 +4390,7 @@
       "nearYearHigh": 4.788069073783355,
       "nearYearLow": -25.18059855521157,
       "perChange30d": -1.3,
-      "perChange365d": 1.51
+      "perChange365d": 1.59
     },
     {
       "symbol": "MOMIDMTM",
@@ -4409,7 +4409,7 @@
       "nearYearHigh": 7.585714285714289,
       "nearYearLow": -18.090543994158445,
       "perChange30d": 2.89,
-      "perChange365d": 1.2
+      "perChange365d": 1.91
     },
     {
       "symbol": "HEALTHAXIS",
@@ -4466,7 +4466,7 @@
       "nearYearHigh": 7.470772740233811,
       "nearYearLow": -35.09575353871775,
       "perChange30d": 2.34,
-      "perChange365d": 10.56
+      "perChange365d": 10.68
     },
     {
       "symbol": "NIFTYBETF",
@@ -4485,7 +4485,7 @@
       "nearYearHigh": 6.807385978070646,
       "nearYearLow": -14.942073036430122,
       "perChange30d": -0.29,
-      "perChange365d": -2.35
+      "perChange365d": -2.44
     },
     {
       "symbol": "SENSEXBETA",
@@ -4504,7 +4504,7 @@
       "nearYearHigh": 4.398106851643909,
       "nearYearLow": -16.05095541401274,
       "perChange30d": -0.36,
-      "perChange365d": 0.0
+      "perChange365d": -2.9
     },
     {
       "symbol": "IDFNIFTYET",
@@ -4523,7 +4523,7 @@
       "nearYearHigh": 5.992862433506146,
       "nearYearLow": -14.373489534264545,
       "perChange30d": -0.79,
-      "perChange365d": -2.6
+      "perChange365d": -2.72
     },
     {
       "symbol": "PVTBKGROWW",
@@ -4599,7 +4599,7 @@
       "nearYearHigh": 8.630054315027156,
       "nearYearLow": -11.487481590574378,
       "perChange30d": 1.31,
-      "perChange365d": -4.72
+      "perChange365d": -4.45
     },
     {
       "symbol": "MONIFTY",
@@ -4613,10 +4613,10 @@
       "volume": 2788.0,
       "tradedValue": 739238.2,
       "nav": 267.6991,
-      "yearHigh": 274.0,
-      "yearLow": 260.15,
-      "nearYearHigh": 2.9197080291970803,
-      "nearYearLow": -2.2487026715356615,
+      "yearHigh": 279.33,
+      "yearLow": 221.55,
+      "nearYearHigh": 4.772133319013348,
+      "nearYearLow": -20.06319115323854,
       "perChange30d": 0.0,
       "perChange365d": 0.0
     },
@@ -4656,7 +4656,7 @@
       "nearYearHigh": 30.677966101694917,
       "nearYearLow": -6.050129645635264,
       "perChange30d": 0.04,
-      "perChange365d": -8.61
+      "perChange365d": -8.47
     },
     {
       "symbol": "FLEXIADD",
@@ -4675,7 +4675,7 @@
       "nearYearHigh": 8.014571948998187,
       "nearYearLow": -15.693012600229084,
       "perChange30d": -0.89,
-      "perChange365d": -7.19
+      "perChange365d": -6.5
     },
     {
       "symbol": "TOP15IETF",
@@ -4694,7 +4694,7 @@
       "nearYearHigh": 3.6091549295774663,
       "nearYearLow": -21.531631520532734,
       "perChange30d": -0.66,
-      "perChange365d": -4.86
+      "perChange365d": -4.95
     },
     {
       "symbol": "HDFCNIF100",
@@ -4713,7 +4713,7 @@
       "nearYearHigh": 5.215260763038159,
       "nearYearLow": -16.17331617331617,
       "perChange30d": -0.55,
-      "perChange365d": -1.49
+      "perChange365d": -1.53
     },
     {
       "symbol": "NXT100CASE",
@@ -4751,7 +4751,7 @@
       "nearYearHigh": 5.9698180204172315,
       "nearYearLow": -12.926439232409365,
       "perChange30d": -1.7,
-      "perChange365d": -5.25
+      "perChange365d": -5.16
     },
     {
       "symbol": "MOIPO",
@@ -4770,7 +4770,7 @@
       "nearYearHigh": 2.4867828470726514,
       "nearYearLow": -36.438356164383556,
       "perChange30d": 2.54,
-      "perChange365d": 4.49
+      "perChange365d": 3.45
     },
     {
       "symbol": "SBIMID150",
@@ -4846,7 +4846,7 @@
       "nearYearHigh": 5.389379364870211,
       "nearYearLow": -20.814403499915862,
       "perChange30d": -0.94,
-      "perChange365d": 4.81
+      "perChange365d": 4.82
     },
     {
       "symbol": "HDFCPVTBAN",
@@ -4865,7 +4865,7 @@
       "nearYearHigh": 4.8218029350104805,
       "nearYearLow": -30.7280954339778,
       "perChange30d": 1.59,
-      "perChange365d": 10.04
+      "perChange365d": 10.12
     },
     {
       "symbol": "GOLD360",
@@ -4884,7 +4884,7 @@
       "nearYearHigh": 31.516853932584265,
       "nearYearLow": -5.040930633347703,
       "perChange30d": 0.08,
-      "perChange365d": -8.6
+      "perChange365d": -8.53
     },
     {
       "symbol": "ABSLBANETF",
@@ -4903,7 +4903,7 @@
       "nearYearHigh": 6.55167415567473,
       "nearYearLow": -26.486168334314304,
       "perChange30d": 0.34,
-      "perChange365d": 6.58
+      "perChange365d": 6.77
     },
     {
       "symbol": "SMALLIETF",
@@ -4941,7 +4941,7 @@
       "nearYearHigh": 13.79310344827586,
       "nearYearLow": -9.289617486338795,
       "perChange30d": 1.02,
-      "perChange365d": -1.0
+      "perChange365d": -0.9
     },
     {
       "symbol": "VALUEAXIS",
@@ -4979,7 +4979,7 @@
       "nearYearHigh": 3.5375040943334484,
       "nearYearLow": -5.935251798561146,
       "perChange30d": 0.65,
-      "perChange365d": 3.01
+      "perChange365d": 2.33
     },
     {
       "symbol": "INFRA",
@@ -5017,7 +5017,7 @@
       "nearYearHigh": 5.639238142661522,
       "nearYearLow": -20.279276420184058,
       "perChange30d": -0.88,
-      "perChange365d": 4.48
+      "perChange365d": 4.46
     },
     {
       "symbol": "PVTBANK",
@@ -5055,7 +5055,7 @@
       "nearYearHigh": 2.6189715745768134,
       "nearYearLow": -6.052173913043473,
       "perChange30d": 0.36,
-      "perChange365d": 3.18
+      "perChange365d": 2.42
     },
     {
       "symbol": "VALUE",
@@ -5093,7 +5093,7 @@
       "nearYearHigh": 15.720840376720595,
       "nearYearLow": -16.957104557640747,
       "perChange30d": -0.96,
-      "perChange365d": 2.38
+      "perChange365d": 2.83
     },
     {
       "symbol": "SBIVALETF",
@@ -5131,7 +5131,7 @@
       "nearYearHigh": 6.6154447193645165,
       "nearYearLow": -19.496750541576397,
       "perChange30d": -1.04,
-      "perChange365d": 4.46
+      "perChange365d": 4.15
     },
     {
       "symbol": "AONETMMQ50",
@@ -5150,7 +5150,7 @@
       "nearYearHigh": 5.151793928242859,
       "nearYearLow": -28.875000000000007,
       "perChange30d": 2.7,
-      "perChange365d": 4.58
+      "perChange365d": 4.69
     },
     {
       "symbol": "QNIFTY",
@@ -5169,7 +5169,7 @@
       "nearYearHigh": 10.0,
       "nearYearLow": -14.72039473684211,
       "perChange30d": -0.38,
-      "perChange365d": -90.25
+      "perChange365d": -90.24
     },
     {
       "symbol": "BANKBETF",
@@ -5188,7 +5188,7 @@
       "nearYearHigh": 5.029585798816556,
       "nearYearLow": -26.60224807730231,
       "perChange30d": 0.17,
-      "perChange365d": 6.63
+      "perChange365d": 6.97
     },
     {
       "symbol": "MOMENTUM30",
@@ -5207,7 +5207,7 @@
       "nearYearHigh": 10.61533974919802,
       "nearYearLow": -13.898179115570413,
       "perChange30d": 1.11,
-      "perChange365d": -4.5
+      "perChange365d": -4.1
     },
     {
       "symbol": "EBANK10",
@@ -5245,7 +5245,7 @@
       "nearYearHigh": 7.686966871652451,
       "nearYearLow": -27.231715652768262,
       "perChange30d": -3.48,
-      "perChange365d": 10.85
+      "perChange365d": 11.45
     },
     {
       "symbol": "HDFCVALUE",
@@ -5264,7 +5264,7 @@
       "nearYearHigh": 11.186671200272027,
       "nearYearLow": -12.829373650107987,
       "perChange30d": -0.68,
-      "perChange365d": -6.79
+      "perChange365d": -6.9
     },
     {
       "symbol": "LICNFNHGP",
@@ -5283,7 +5283,7 @@
       "nearYearHigh": 6.099608282036943,
       "nearYearLow": -15.014918151761947,
       "perChange30d": 0.06,
-      "perChange365d": -1.01
+      "perChange365d": -0.98
     },
     {
       "symbol": "MOSERVICE",
@@ -5302,7 +5302,7 @@
       "nearYearHigh": 6.114285714285716,
       "nearYearLow": -16.113074204946994,
       "perChange30d": -0.64,
-      "perChange365d": -3.7
+      "perChange365d": -3.13
     },
     {
       "symbol": "CHOICEGOLD",
@@ -5321,7 +5321,7 @@
       "nearYearHigh": 29.260926548521287,
       "nearYearLow": -7.211330857587006,
       "perChange30d": -0.4,
-      "perChange365d": -8.8
+      "perChange365d": -8.86
     },
     {
       "symbol": "ELM250",
@@ -5378,7 +5378,7 @@
       "nearYearHigh": 2.626210171000402,
       "nearYearLow": -4.075645244419776,
       "perChange30d": 0.07,
-      "perChange365d": 2.12
+      "perChange365d": 0.97
     },
     {
       "symbol": "LICNMID100",
@@ -5397,7 +5397,7 @@
       "nearYearHigh": 8.0421686746988,
       "nearYearLow": -16.749521988527736,
       "perChange30d": -0.97,
-      "perChange365d": 0.31
+      "perChange365d": 0.36
     },
     {
       "symbol": "SMALLGROWW",
@@ -5435,7 +5435,7 @@
       "nearYearHigh": 5.451586655817739,
       "nearYearLow": -17.255297679112,
       "perChange30d": -1.37,
-      "perChange365d": -1.87
+      "perChange365d": -1.78
     },
     {
       "symbol": "SBIEQLWT50",
@@ -5492,7 +5492,7 @@
       "nearYearHigh": 3.1077694235589024,
       "nearYearLow": -42.76218611521418,
       "perChange30d": 10.03,
-      "perChange365d": -87.04
+      "perChange365d": -87.02
     },
     {
       "symbol": "NV20",
@@ -5511,7 +5511,7 @@
       "nearYearHigh": 13.930053349140493,
       "nearYearLow": -15.0554675118859,
       "perChange30d": -0.55,
-      "perChange365d": -90.67
+      "perChange365d": -90.65
     },
     {
       "symbol": "FMCGADD",
@@ -5549,7 +5549,7 @@
       "nearYearHigh": 4.05083399523432,
       "nearYearLow": -16.35523020612599,
       "perChange30d": 1.82,
-      "perChange365d": -0.43
+      "perChange365d": -0.12
     },
     {
       "symbol": "MANUFGBEES",
@@ -5568,7 +5568,7 @@
       "nearYearHigh": 5.58340132882621,
       "nearYearLow": -16.883116883116887,
       "perChange30d": 0.68,
-      "perChange365d": 5.04
+      "perChange365d": 5.06
     },
     {
       "symbol": "BBNPPGOLD",
@@ -5587,7 +5587,7 @@
       "nearYearHigh": 34.14832925835371,
       "nearYearLow": -3.236797274275977,
       "perChange30d": -0.25,
-      "perChange365d": -8.87
+      "perChange365d": -8.8
     },
     {
       "symbol": "SNXT30BEES",
@@ -5606,7 +5606,7 @@
       "nearYearHigh": 5.273788150807903,
       "nearYearLow": -14.607656801520507,
       "perChange30d": -0.75,
-      "perChange365d": 4.22
+      "perChange365d": 4.53
     },
     {
       "symbol": "LOWVOL",
@@ -5625,7 +5625,7 @@
       "nearYearHigh": 4.198995892286622,
       "nearYearLow": -20.093832246252433,
       "perChange30d": -0.65,
-      "perChange365d": -3.11
+      "perChange365d": -2.94
     },
     {
       "symbol": "MSCIINDIA",
@@ -5644,7 +5644,7 @@
       "nearYearHigh": 4.092471102780378,
       "nearYearLow": -18.076923076923073,
       "perChange30d": 0.03,
-      "perChange365d": -1.61
+      "perChange365d": -1.42
     },
     {
       "symbol": "SBICONS",
@@ -5701,7 +5701,7 @@
       "nearYearHigh": 4.504504504504515,
       "nearYearLow": -19.24999999999999,
       "perChange30d": 0.63,
-      "perChange365d": -1.85
+      "perChange365d": -1.65
     },
     {
       "symbol": "MOMETAL",
@@ -5739,7 +5739,7 @@
       "nearYearHigh": 29.791540174053836,
       "nearYearLow": -23.892857142857135,
       "perChange30d": -0.89,
-      "perChange365d": -17.76
+      "perChange365d": -17.43
     },
     {
       "symbol": "BANKADD",
@@ -5758,7 +5758,7 @@
       "nearYearHigh": 2.9729729729729577,
       "nearYearLow": -26.6810429327583,
       "perChange30d": 0.48,
-      "perChange365d": 6.77
+      "perChange365d": 6.96
     },
     {
       "symbol": "EBANKNIFTY",
@@ -5777,7 +5777,7 @@
       "nearYearHigh": 8.747658164000576,
       "nearYearLow": -26.51348651348652,
       "perChange30d": -0.16,
-      "perChange365d": 5.92
+      "perChange365d": 6.12
     },
     {
       "symbol": "MOMGF",
@@ -5796,7 +5796,7 @@
       "nearYearHigh": 6.866752306434655,
       "nearYearLow": -15.663524292965914,
       "perChange30d": 0.84,
-      "perChange365d": 5.94
+      "perChange365d": 4.77
     },
     {
       "symbol": "NETF",
@@ -5815,7 +5815,7 @@
       "nearYearHigh": 5.360191191532943,
       "nearYearLow": -15.983263598326356,
       "perChange30d": 0.44,
-      "perChange365d": -1.97
+      "perChange365d": -1.91
     },
     {
       "symbol": "MIDCAPADD",
@@ -5834,7 +5834,7 @@
       "nearYearHigh": 12.117647058823529,
       "nearYearLow": -16.294758692267777,
       "perChange30d": -1.1,
-      "perChange365d": 0.04
+      "perChange365d": 0.49
     },
     {
       "symbol": "SMALLADD",
@@ -5853,7 +5853,7 @@
       "nearYearHigh": 7.589743589743593,
       "nearYearLow": -28.622412562455388,
       "perChange30d": 1.46,
-      "perChange365d": 8.29
+      "perChange365d": 8.35
     },
     {
       "symbol": "MOREIT",
@@ -5891,7 +5891,7 @@
       "nearYearHigh": 3.9799072642967452,
       "nearYearLow": -21.219512195121958,
       "perChange30d": 1.1,
-      "perChange365d": 2.52
+      "perChange365d": 2.39
     },
     {
       "symbol": "GROWWMC150",
@@ -5910,7 +5910,7 @@
       "nearYearHigh": 8.297959183673475,
       "nearYearLow": -16.04855371900826,
       "perChange30d": -0.44,
-      "perChange365d": 0.9
+      "perChange365d": 1.02
     },
     {
       "symbol": "NEXT50ADD",
@@ -5948,7 +5948,7 @@
       "nearYearHigh": 5.5574535929848485,
       "nearYearLow": -17.932309442548373,
       "perChange30d": -0.6,
-      "perChange365d": -3.12
+      "perChange365d": -2.91
     },
     {
       "symbol": "CONS",
@@ -5986,7 +5986,7 @@
       "nearYearHigh": 13.193548387096774,
       "nearYearLow": -27.838479809976246,
       "perChange30d": 3.52,
-      "perChange365d": 5.38
+      "perChange365d": 5.9
     },
     {
       "symbol": "BIRLATOTAL",
@@ -6024,7 +6024,7 @@
       "nearYearHigh": 9.334735734946108,
       "nearYearLow": -11.621884104888302,
       "perChange30d": -1.23,
-      "perChange365d": -4.83
+      "perChange365d": -4.73
     },
     {
       "symbol": "ABSL10BANK",
@@ -6100,7 +6100,7 @@
       "nearYearHigh": 3.0147016761054917,
       "nearYearLow": -14.880065049464683,
       "perChange30d": -0.26,
-      "perChange365d": 1.36
+      "perChange365d": 1.33
     },
     {
       "symbol": "GROWWLOVOL",
@@ -6119,7 +6119,7 @@
       "nearYearHigh": 4.684684684684681,
       "nearYearLow": -12.673056443024487,
       "perChange30d": -0.66,
-      "perChange365d": -1.58
+      "perChange365d": -1.31
     },
     {
       "symbol": "MOGROWTH",
@@ -6176,7 +6176,7 @@
       "nearYearHigh": 2.5945144551519643,
       "nearYearLow": -8.005918132500419,
       "perChange30d": -0.12,
-      "perChange365d": 4.6
+      "perChange365d": 4.22
     },
     {
       "symbol": "MON50EQUAL",
@@ -6214,7 +6214,7 @@
       "nearYearHigh": 6.25252525252525,
       "nearYearLow": -20.360523926857738,
       "perChange30d": -2.75,
-      "perChange365d": 0.0
+      "perChange365d": -0.39
     },
     {
       "symbol": "LICNETFSEN",
@@ -6233,7 +6233,7 @@
       "nearYearHigh": 7.466807018937631,
       "nearYearLow": -17.751127848053265,
       "perChange30d": -0.97,
-      "perChange365d": -2.33
+      "perChange365d": -3.03
     },
     {
       "symbol": "MOPVTBANK",
@@ -6290,7 +6290,7 @@
       "nearYearHigh": 7.808219178082184,
       "nearYearLow": -14.55319148936171,
       "perChange30d": -1.82,
-      "perChange365d": -0.07
+      "perChange365d": 0.22
     },
     {
       "symbol": "BNKETFAXIS",
@@ -6328,7 +6328,7 @@
       "nearYearHigh": 4.625380982684129,
       "nearYearLow": -15.08709534009618,
       "perChange30d": 0.18,
-      "perChange365d": -2.17
+      "perChange365d": -1.94
     },
     {
       "symbol": "MIDCAPBETA",
@@ -6347,7 +6347,7 @@
       "nearYearHigh": 9.432000000000006,
       "nearYearLow": -17.620779220779212,
       "perChange30d": -1.0,
-      "perChange365d": 0.0
+      "perChange365d": 1.14
     },
     {
       "symbol": "MONIFTY100",
@@ -6366,7 +6366,7 @@
       "nearYearHigh": 3.7010159651669072,
       "nearYearLow": -18.588025022341377,
       "perChange30d": -0.49,
-      "perChange365d": -2.24
+      "perChange365d": -1.91
     },
     {
       "symbol": "NEXT30ADD",
@@ -6385,7 +6385,7 @@
       "nearYearHigh": 9.528907922912211,
       "nearYearLow": -14.250946457544629,
       "perChange30d": -0.92,
-      "perChange365d": 3.7
+      "perChange365d": 3.93
     },
     {
       "symbol": "ENERGYAXIS",
@@ -6461,7 +6461,7 @@
       "nearYearHigh": 8.324401571989991,
       "nearYearLow": -15.898825654923213,
       "perChange30d": -0.43,
-      "perChange365d": -1.95
+      "perChange365d": -1.76
     },
     {
       "symbol": "SENSEXADD",
@@ -6480,7 +6480,7 @@
       "nearYearHigh": 4.336591394225367,
       "nearYearLow": -16.214003002593163,
       "perChange30d": -0.36,
-      "perChange365d": -2.84
+      "perChange365d": -2.49
     },
     {
       "symbol": "MO10YGSEC",
@@ -6518,7 +6518,7 @@
       "nearYearHigh": 15.212121212121211,
       "nearYearLow": -6.590476190476193,
       "perChange30d": -3.6,
-      "perChange365d": -5.85
+      "perChange365d": -5.58
     },
     {
       "symbol": "MOBANK10",
@@ -6575,7 +6575,7 @@
       "nearYearHigh": 15.335658238884049,
       "nearYearLow": -8.502793296089385,
       "perChange30d": 1.69,
-      "perChange365d": -1.06
+      "perChange365d": -0.95
     },
     {
       "symbol": "CONSUMAXIS",
@@ -6632,7 +6632,7 @@
       "nearYearHigh": 4.179924790280591,
       "nearYearLow": -4.825949367088603,
       "perChange30d": 0.14,
-      "perChange365d": 4.78
+      "perChange365d": 4.89
     },
     {
       "symbol": "ELMDIV",
@@ -6670,7 +6670,7 @@
       "nearYearHigh": 4.608695652173923,
       "nearYearLow": -4.443033957473801,
       "perChange30d": -1.33,
-      "perChange365d": 0.0
+      "perChange365d": 3.31
     },
     {
       "symbol": "HDFCLOWVOL",
@@ -6689,7 +6689,7 @@
       "nearYearHigh": 5.789946140035919,
       "nearYearLow": -14.386920980926414,
       "perChange30d": -0.57,
-      "perChange365d": -2.69
+      "perChange365d": -2.55
     },
     {
       "symbol": "HYBRIDETF",
@@ -6803,7 +6803,7 @@
       "nearYearHigh": 4.000606152447331,
       "nearYearLow": -26.62402558464921,
       "perChange30d": 1.25,
-      "perChange365d": 6.03
+      "perChange365d": 6.1
     },
     {
       "symbol": "IVZSENSEX",
@@ -6860,7 +6860,7 @@
       "nearYearHigh": 2.500000000000002,
       "nearYearLow": -5.06849315068493,
       "perChange30d": 0.62,
-      "perChange365d": 4.16
+      "perChange365d": 3.65
     },
     {
       "symbol": "MSCIADD",
@@ -6879,7 +6879,7 @@
       "nearYearHigh": 9.791666666666675,
       "nearYearLow": -14.81060606060606,
       "perChange30d": -0.66,
-      "perChange365d": -1.4
+      "perChange365d": -1.53
     },
     {
       "symbol": "ESENSEX",
@@ -6898,7 +6898,7 @@
       "nearYearHigh": 5.5227272727272725,
       "nearYearLow": -15.681090858494496,
       "perChange30d": -0.25,
-      "perChange365d": -2.46
+      "perChange365d": -2.67
     },
     {
       "symbol": "GSEC10ABSL",
@@ -6917,7 +6917,7 @@
       "nearYearHigh": 6.608884073672801,
       "nearYearLow": -3.749652809925004,
       "perChange30d": 0.07,
-      "perChange365d": 2.11
+      "perChange365d": 2.13
     },
     {
       "symbol": "SECLEDBETA",
@@ -6974,7 +6974,7 @@
       "nearYearHigh": 3.079710144927541,
       "nearYearLow": -6.573705179282863,
       "perChange30d": 1.98,
-      "perChange365d": 0.0
+      "perChange365d": 2.65
     },
     {
       "symbol": "BIRLALIQID",
@@ -7031,7 +7031,7 @@
       "nearYearHigh": 7.509157509157501,
       "nearYearLow": -6.727721028531173,
       "perChange30d": 0.07,
-      "perChange365d": 3.13
+      "perChange365d": 2.23
     }
   ]
 }
